@@ -1,18 +1,23 @@
 [1. Eleven kan anvende et objektorienteret programmeringssprog til at udarbejde konsolprogrammer, der indeholder flere klasser og er i overensstemmelse med OOP konceptet.](https://github.com/MRasch1/K-rselslog)
 
-<details>
-Hejsa
-</details>
 
- 
 
-2. Eleven har en grundlæggende viden om det valgte programmeringssprog/framework.
+[2. Eleven har en grundlæggende viden om det valgte programmeringssprog/framework.](https://github.com/MRasch1/Tre-Cases)
 
  
 
 3. Eleven kan definere og designe egne klasser.
 
- 
+ <details>
+
+Public Class Fruits()
+{
+
+string[] = {"Banana", "Pineapple", "Lemon"};
+
+}
+
+</details>
 
 4. Eleven kan erklære og instantiere objekter.
 
