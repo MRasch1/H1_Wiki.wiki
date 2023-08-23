@@ -13,7 +13,7 @@
 public class Fruits()
 {
 
-string[] = {"Banana", "Pineapple", "Lemon"};
+string[] fruits = {"Banana", "Pineapple", "Lemon"};
 
 }
 
