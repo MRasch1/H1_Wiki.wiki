@@ -10,7 +10,7 @@
 
  <details>
 
-Public Class Fruits()
+public class Fruits()
 {
 
 string[] = {"Banana", "Pineapple", "Lemon"};
