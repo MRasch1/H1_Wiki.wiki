@@ -37,7 +37,7 @@ Console.WriteLine(myObj.fruit);
 
 </details>
 
-5. Eleven kan redegøre for typer af collections og kan udpege hensigtmæssigt i forhold til et behov.
+[5. Eleven kan redegøre for typer af collections og kan udpege hensigtmæssigt i forhold til et behov.](https://github.com/MRasch1/OOP007_Praktisk-Opgave_Galactica/tree/master/OOP007_Praktisk-Opgave)
 
  
 
