@@ -10,10 +10,10 @@
 
  <details>
 
-public class Fruits()
+public class Fruit()
 {
 
-string[] fruits = {"Banana", "Pineapple", "Lemon"};
+string fruit = "Banana";
 
 }
 
@@ -21,7 +21,21 @@ string[] fruits = {"Banana", "Pineapple", "Lemon"};
 
 4. Eleven kan erklære og instantiere objekter.
 
- 
+ <details>
+
+class Fruit()
+{
+
+string fruit = "Banana";
+
+static void Main(string[] args)
+{
+Fruit myObj = new Fruit();
+Console.WriteLine(myObj.fruit);
+}
+}
+
+</details>
 
 5. Eleven kan redegøre for typer af collections og kan udpege hensigtmæssigt i forhold til et behov.
 
