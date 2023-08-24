@@ -47,6 +47,20 @@ Console.WriteLine(myObj.fruit);
 
 7. Eleven kan håndtere "exception handling".
 
+<details>
+try
+{
+string[] fruits ={"Banana", "Apple", "Pear"};
+Console.WriteLine(fruits[5]);
+}
+catch (Exception e)
+{
+Console.WriteLine(e.Message);
+//Or
+//Console.WriteLine("Something went wrong");
+}
+
+</details>
  
 
 8. Eleven kan redegøre for OOP konceptet såsom indkapsling, polymorfi og arv.
