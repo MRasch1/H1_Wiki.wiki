@@ -41,7 +41,7 @@ Console.WriteLine(myObj.fruit);
 
  
 
-6. Eleven kan anvende en given kodestandard for det pågældende sprog.
+[6. Eleven kan anvende en given kodestandard for det pågældende sprog.](https://github.com/MRasch1/Person-objekt/blob/master/OOP001/Person.cs)
 
  
 
