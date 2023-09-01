@@ -73,6 +73,23 @@ Console.WriteLine(e.Message);
 
 10. Eleven kan implementere abstrakte klasser og metoder.
 
+<detail>
+abstract class Fruits
+{
+public abstract void fruitColor();
+}
+
+class Banana : Fruits
+{
+
+public override void fruitColor()
+{
+Console.WriteLine("Banana is yellow");
+}
+
+}
+
+</details>
  
 
 11. Eleven kan skelne mellem override og overload af metoder.
