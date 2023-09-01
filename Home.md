@@ -73,7 +73,7 @@ Console.WriteLine(e.Message);
 
 10. Eleven kan implementere abstrakte klasser og metoder.
 
-<detail>
+<details>
 abstract class Fruits
 {
 public abstract void fruitColor();
