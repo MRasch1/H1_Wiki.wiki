@@ -94,6 +94,23 @@ Console.WriteLine("Banana is yellow");
 
 11. Eleven kan skelne mellem override og overload af metoder.
 
+<details>
+
+Method override: Tillader dig at bruge den samme metode men med andre input parameter.
+
+Method overload: Er en del af polymorphism, som gør brug af arv. Du kan bruge en metode fra parent klassen i flere forskellige child klasser
+og på den måde have den samme klasse gøre noget forskelligt i klasserne som har nedarvet metoden.
+
+</details>
+
  
 
 12. Eleven kan skelne mellem valget af "access modifiers"/virkefelter.
+
+<details>
+
+Public: koden er tilgængelig i alle klasser.
+Private: koden er kun tilgængelig i den klasse den er lavet indenfor.
+Protected: koden er tilgængelig indenfor dens egen klasse, eller fra en nedarvet klasse.
+
+</details>
