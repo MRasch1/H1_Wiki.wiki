@@ -10,18 +10,23 @@
 
  <details>
 
+```c#
+
 public class Fruit()
 {
 
 string fruit = "Banana";
 
 }
+```
 
 </details>
 
 4. Eleven kan erklære og instantiere objekter.
 
  <details>
+
+```c#
 
 class Fruit()
 {
@@ -34,6 +39,8 @@ Fruit myObj = new Fruit();
 Console.WriteLine(myObj.fruit);
 }
 }
+
+```
 
 </details>
 
@@ -48,6 +55,9 @@ Console.WriteLine(myObj.fruit);
 7. Eleven kan håndtere "exception handling".
 
 <details>
+
+```c#
+
 try
 {
 string[] fruits ={"Banana", "Apple", "Pear"};
@@ -59,6 +69,8 @@ Console.WriteLine(e.Message);
 //Or
 //Console.WriteLine("Something went wrong");
 }
+
+```
 
 </details>
  
@@ -74,6 +86,9 @@ Console.WriteLine(e.Message);
 10. Eleven kan implementere abstrakte klasser og metoder.
 
 <details>
+
+```c#
+
 abstract class Fruits
 {
 public abstract void fruitColor();
@@ -88,6 +103,8 @@ Console.WriteLine("Banana is yellow");
 }
 
 }
+
+```
 
 </details>
  
